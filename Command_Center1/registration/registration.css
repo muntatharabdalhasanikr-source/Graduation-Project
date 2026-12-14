@@ -1,0 +1,313 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================================
+   الترويسة الموحدة
+   ========================================= */
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 5px solid #1a3a5f;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-logo {
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    color: #1a3a5f;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.header-center p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* =========================================
+   شريط القوائم الموحد والثابت
+   ========================================= */
+.main-nav {
+    background-color: #122b47;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #2a4d75;
+}
+
+.nav-links li a.active {
+    background-color: #b89b5e;
+    font-weight: bold;
+}
+
+/* =========================================
+   الحاوية الرئيسية والنموذج
+   ========================================= */
+.main-content {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.form-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-section h2 {
+    color: #1a3a5f;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* تنسيق المجموعات (fieldset) */
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #f9fbfc;
+}
+
+legend {
+    color: #1a3a5f;
+    font-weight: bold;
+    padding: 0 10px;
+    font-size: 18px;
+}
+
+/* تنسيق الصفوف (لجعل الحقول بجانب بعضها) */
+.form-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px; /* لكي تنزل للأسفل في الشاشات الصغيرة */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    color: #444;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus, 
+.form-group select:focus {
+    border-color: #1a3a5f;
+    box-shadow: 0 0 5px rgba(26, 58, 95, 0.3);
+}
+
+/* أزرار الراديو ومربعات الاختيار */
+.radio-group, 
+.checkbox-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.radio-group label, 
+.checkbox-group label {
+    font-weight: normal;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #fff;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* زر التحقق الصغير */
+.btn-small {
+    background-color: #1a3a5f;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.btn-small:hover { background-color: #122b47; }
+
+/* =========================================
+   قسم الخصم والأزرار
+   ========================================= */
+.discount-section {
+    text-align: center;
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #fdf3e1;
+    border-radius: 8px;
+    border: 1px dashed #b89b5e;
+}
+
+.btn-discount {
+    background-color: #b89b5e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-discount:hover { background-color: #9c804a; }
+
+.action-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #1a3a5f;
+    color: white;
+}
+.btn-primary:hover { background-color: #122b47; }
+
+/* =========================================
+   قسم عرض النتيجة (الفاتورة)
+   ========================================= */
+.result-section {
+    margin-top: 30px;
+    background-color: #e6f4ea;
+    padding: 25px;
+    border-radius: 8px;
+    border-right: 5px solid #1e8e3e;
+}
+
+.result-section h3 {
+    color: #1e8e3e;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccead6;
+    padding-bottom: 10px;
+}
+
+.result-section p {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* التذييل */
+.site-footer {
+    background-color: #122b47;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.back-to-top {
+    color: #b89b5e;
+    text-decoration: none;
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* التجاوب مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    fieldset {
+        padding: 15px;
+    }
+}

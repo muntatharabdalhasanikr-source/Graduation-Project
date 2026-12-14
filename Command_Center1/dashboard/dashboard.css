@@ -1,0 +1,209 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* الترويسة وشريط القوائم (موحد) */
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 5px solid #1a3a5f;
+}
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header-logo { width: 100px; height: auto; border-radius: 50%; }
+.header-center { text-align: center; }
+.header-center h1 { color: #1a3a5f; font-size: 36px; margin-bottom: 5px; }
+.header-center p { color: #666; font-size: 16px; }
+
+.main-nav {
+    background-color: #122b47;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.nav-links { list-style: none; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.nav-links li a { color: #ffffff; text-decoration: none; padding: 10px 15px; display: block; border-radius: 5px; transition: 0.3s; }
+.nav-links li a:hover { background-color: #2a4d75; }
+.nav-links li a.active { background-color: #b89b5e; font-weight: bold; }
+
+/* لوحة التحكم */
+.main-content { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+
+.welcome-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    border-right: 5px solid #b89b5e;
+}
+
+.welcome-card h2 {
+    color: #1a3a5f;
+    margin-bottom: 15px;
+}
+
+.invoice-info {
+    background-color: #f9fbfc;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #eee;
+}
+
+.invoice-info p { margin-bottom: 8px; font-size: 16px; }
+.invoice-info span { color: #1a3a5f; font-weight: bold; }
+
+/* خيارات الطالب (Flexbox) */
+.options-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.option-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    border-top: 4px solid #1a3a5f;
+}
+
+.option-card h3 { color: #1a3a5f; margin-bottom: 10px; }
+.option-card p { color: #666; margin-bottom: 20px; }
+
+/* الأزرار */
+.btn-primary {
+    display: inline-block;
+    background-color: #1a3a5f;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+.btn-primary:hover { background-color: #122b47; }
+
+.btn-secondary {
+    display: inline-block;
+    background-color: #b89b5e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+.btn-secondary:hover { background-color: #9c804a; }
+
+/* نموذج الحصص العملية */
+.practical-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-top: 30px;
+    border-right: 5px solid #1e8e3e;
+}
+
+.practical-section h2 { color: #1e8e3e; margin-bottom: 20px; }
+
+.form-row { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; }
+.form-group { flex: 1; min-width: 200px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 15px;
+}
+
+.success-message {
+    background-color: #e6f4ea;
+    color: #1e8e3e;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    border: 1px solid #1e8e3e;
+}
+
+/* التذييل */
+.site-footer {
+    background-color: #122b47; color: white; text-align: center;
+    padding: 30px 20px; margin-top: 50px;
+}
+.back-to-top { color: #b89b5e; text-decoration: none; display: block; margin-top: 15px; font-weight: bold; }
+
+@media (max-width: 768px) {
+    .header-top { flex-direction: column; gap: 15px; }
+    .form-row { flex-direction: column; }
+}
+/* =========================================
+   بطاقة التعرف على الأسئلة في لوحة التحكم
+   ========================================= */
+.questions-section-dashboard {
+    margin-top: 30px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-top: 4px solid #b89b5e;
+    text-align: center;
+}
+
+.questions-card-dashboard h2 {
+    color: #1a3a5f;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.questions-card-dashboard p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.btn-questions {
+    display: inline-block;
+    background-color: #b89b5e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-questions:hover {
+    background-color: #9c804a;
+}

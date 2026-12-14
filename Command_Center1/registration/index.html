@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسجيل الإلكتروني - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <link rel="stylesheet" href="registration.css">
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>التسجيل الإلكتروني</h1>
+                <p>املأ بياناتك بدقة لحساب رسومك وإتمام التسجيل</p>
+            </div>
+            <!-- تم تعديل الصورة من y2 إلى y1 -->
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+    <nav class="main-nav">
+    <div class="container">
+        <ul class="nav-links">
+            <li><a href="../main/index.html">الرئيسية</a></li>
+            <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+            <li><a href="../guide/index.html">دليل التسجيل</a></li>
+            <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+            <li><a href="../about/index.html">عن المركز</a></li>
+            <li id="questionsNavLink" style="display: none;"><a href="../questions/index.html">التعرف على الأسئلة</a></li>
+        </ul>
+    </div>
+</nav>
+    <main class="main-content">
+        <div class="container">
+            <section class="form-section">
+                <h2>استمارة التسجيل</h2>
+                <form id="registrationForm">
+                    
+                    <fieldset>
+                        <legend>البيانات الشخصية</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">الاسم الأول:</label>
+                                <input type="text" id="firstName" placeholder="مثال: أحمد" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="fatherName">اسم الأب:</label>
+                                <input type="text" id="fatherName" placeholder="مثال: علي" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="motherName">اسم الأم:</label>
+                                <input type="text" id="motherName" placeholder="مثال: فاطمة" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="studentAge">العمر:</label>
+                                <input type="number" id="studentAge" placeholder="مثال: 20" required>
+                                <button type="button" class="btn-small" onclick="checkAge()">تحقق</button>
+                            </div>
+                            <div class="form-group">
+                                <label for="nationalId">رقم البطاقة الوطنية:</label>
+                                <input type="text" id="nationalId" placeholder="أدخل الرقم" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="neighborhood">الحي / المنطقة:</label>
+                                <input type="text" id="neighborhood" placeholder="مثال: حي الحسين" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone1">رقم الهاتف الأول:</label>
+                                <input type="tel" id="phone1" placeholder="07XXXXXXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone2">رقم الهاتف الثاني:</label>
+                                <input type="tel" id="phone2" placeholder="رقم بديل (اختياري)">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>المستندات المطلوبة (تأكيد الإرفاق)</legend>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" id="docId" required> صورة البطاقة الوطنية</label>
+                            <label><input type="checkbox" id="docPhotos" required> 4 صور شخصية حديثة</label>
+                            <label><input type="checkbox" id="docMedical" required> كتاب فحص طبي</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>تفاصيل البرنامج</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="programType">البرنامج التدريبي:</label>
+                                <!-- الخيارات المحدثة لتطابق صفحة البرامج -->
+                                <select id="programType">
+                                    <option value="private">برنامج السيارات الصالون - 150,000 دينار</option>
+                                    <option value="truck">برنامج الشاحنات الثقيلة - 200,000 دينار</option>
+                                    <option value="bus">برنامج الحافلات (الباص) - 200,000 دينار</option>
+                                    <option value="pickup">برنامج سيارات الحمل - 180,000 دينار</option>
+                                    <option value="motorcycle">برنامج الدراجات النارية - 100,000 دينار</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="extraSessions">عدد الحصص الإضافية (25,000 للحصة):</label>
+                                <input type="number" id="extraSessions" value="0" min="0">
+                            </div>
+                            <div class="form-group">
+                                <label>الفترة المفضلة:</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="period" value="morning" checked> صباحية</label>
+                                    <label><input type="radio" name="period" value="evening"> مسائية (+10,000)</label>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="discount-section">
+                        <button type="button" class="btn-discount" id="discountBtn" onclick="applyDiscount()">🎁 هل أنت طالب جديد؟ اضغط هنا للخصم</button>
+                        <p id="discountMsg" style="color: #1e8e3e; font-weight: bold; margin-top: 10px; display: none;">✅ تم تأكيد خصم الطالب الجديد (10%)</p>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button type="button" class="btn btn-primary" onclick="calculateFees()">حساب الرسوم وإتمام التسجيل</button>
+                    </div>
+                </form>
+
+                <div id="resultSection" class="result-section" style="display: none;">
+                    <h3>ملخص الفاتورة والتسجيل:</h3>
+                    <div id="invoiceDetails"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مركز تدريب القيادة</p>
+        <a href="#top" class="back-to-top">العودة إلى الأعلى</a>
+    </footer>
+
+    <script src="registration.js"></script>
+</body>
+</html>

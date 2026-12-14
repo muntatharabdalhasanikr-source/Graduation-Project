@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل التسجيل - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>دليل التسجيل والأسعار</h1>
+                <p>كل ما تحتاج معرفته قبل الانضمام إلينا</p>
+            </div>
+            <!-- تم تعديل الصورة هنا -->
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+   <nav class="main-nav">
+    <div class="container">
+        <ul class="nav-links">
+            <li><a href="../main/index.html">الرئيسية</a></li>
+            <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+            <li><a href="../guide/index.html">دليل التسجيل</a></li>
+            <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+            <li><a href="../about/index.html">عن المركز</a></li>
+            <li id="questionsNavLink" style="display: none;"><a href="../questions/index.html">التعرف على الأسئلة</a></li>
+        </ul>
+    </div>
+</nav>
+    <main class="main-content">
+        <div class="container">
+            
+            <section class="fees-section">
+                <h2>رسوم البرامج والحصص الإضافية</h2>
+                <div class="table-responsive">
+                    <table class="fees-table">
+                        <caption>جدول يوضح تكاليف التسجيل حسب الفئة</caption>
+                        <tr>
+                            <th>الفئة</th>
+                            <th>الرسوم الأساسية</th>
+                            <th>تكلفة الحصة الإضافية</th>
+                        </tr>
+                        <tr>
+                            <td>برنامج السيارات الصالون</td>
+                            <td>150,000 دينار</td>
+                            <td rowspan="2">25,000 دينار / حصة</td>
+                        </tr>
+                        <tr>
+                            <td>برنامج الشاحنات والباصات</td>
+                            <td>200,000 دينار</td>
+                        </tr>
+                        <tr>
+                            <td>برنامج سيارات الحمل</td>
+                            <td>180,000 دينار</td>
+                            <td>20,000 دينار / حصة</td>
+                        </tr>
+                        <tr>
+                            <td>برنامج الدراجات النارية</td>
+                            <td>100,000 دينار</td>
+                            <td>15,000 دينار / حصة</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+
+            <section class="documents-section">
+                <h2>المستندات المطلوبة للتسجيل</h2>
+                <ul class="documents-list">
+                    <li>صورة واضحة عن البطاقة الوطنية (أو هوية الأحوال المدنية).</li>
+                    <li>عدد (4) صور شخصية حديثة ذات خلفية بيضاء.</li>
+                    <li>كتاب فحص طبي (نظر ودم) من مركز صحي معتمد.</li>
+                    <li>صورة عن رخصة القيادة السابقة (إن وجدت).</li>
+                    <li>إيصال دفع الرسوم (في حال الدفع المسبق).</li>
+                </ul>
+            </section>
+
+            <section class="instructions-section">
+                <h2>تعليمات وإجراءات التسجيل</h2>
+                <ol class="steps-list">
+                    <li>الدخول إلى صفحة <strong>التسجيل الإلكتروني</strong> في الموقع وتعبئة البيانات.</li>
+                    <li>اختيار البرنامج التدريبي (صالون، شاحنة، باص، حمل، أو دراجة).</li>
+                    <li>تحديد عدد الحصص الإضافية (إن وجدت) والفترة المفضلة.</li>
+                    <li>تأكيد إرفاق المستندات المطلوبة (البطاقة الوطنية، الفحص الطبي، الصور).</li>
+                    <li>التحقق من استيفاء شرط العمر (18 سنة فأكثر).</li>
+                    <li>دفع الرسوم المقررة واستلام إيصال التسجيل الرسمي.</li>
+                    <li>بعد التسجيل، يتم الدخول إلى <strong>لوحة الطالب</strong> لاختيار الاختبار النظري أو حجز موعد الحصص العملية.</li>
+                </ol>
+            </section>
+
+            <section class="age-check-section">
+                <h2>تحقق من أهليتك للقيادة</h2>
+                <p>شروط العمر: <em>يجب أن يكون عمرك 18 سنة أو أكثر</em> للتسجيل في برامج السيارات.</p>
+                
+                <div class="form-group">
+                    <label for="ageInput">أدخل عمرك هنا:</label>
+                    <input type="number" id="ageInput" placeholder="مثال: 20">
+                    <button type="button" class="check-btn" onclick="checkAge()">تحقق من العمر</button>
+                </div>
+                
+                <div id="ageResult" class="result-box"></div>
+            </section>
+
+            <section class="times-section">
+                <h2>أوقات التدريب المتاحة</h2>
+                <ul class="times-list">
+                    <li><strong>الفترة الصباحية:</strong> من الساعة 8:00 صباحاً حتى 12:00 ظهراً.</li>
+                    <li><strong>الفترة المسائية:</strong> من الساعة 4:00 عصراً حتى 8:00 مساءً.</li>
+                    <li><strong>أيام العمل:</strong> من الأحد إلى الخميس (الجمعة والسبت عطلة رسمية).</li>
+                </ul>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مركز تدريب القيادة</p>
+        <a href="#top" class="back-to-top">العودة إلى الأعلى</a>
+    </footer>
+
+    <script src="guide.js"></script>
+</body>
+</html>

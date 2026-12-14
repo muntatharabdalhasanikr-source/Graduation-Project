@@ -1,0 +1,66 @@
+/* التنسيقات الموحدة */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { background-color: #f4f6f9; color: #333; line-height: 1.6; }
+.site-header { background-color: #ffffff; padding: 20px 0; border-bottom: 5px solid #1a3a5f; }
+.header-top { display: flex; justify-content: space-between; align-items: center; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.header-logo { width: 100px; border-radius: 50%; }
+.header-center { text-align: center; }
+.header-center h1 { color: #1a3a5f; font-size: 36px; }
+.main-nav { background-color: #122b47; padding: 10px 0; position: sticky; top: 0; z-index: 1000; }
+.container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+.nav-links { list-style: none; display: flex; justify-content: center; gap: 15px; }
+.nav-links li a { color: #ffffff; text-decoration: none; padding: 10px 15px; border-radius: 5px; }
+
+/* بطاقة النتيجة */
+.main-content { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+.result-card { background: #fff; padding: 30px; border-radius: 8px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #1a3a5f; margin-bottom: 30px; }
+.score-circle { width: 130px; height: 130px; border: 8px solid #1a3a5f; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 32px; font-weight: bold; color: #1a3a5f; margin: 20px auto; background: #f4f6f9; }
+
+/* بطاقة الحجز */
+.booking-card { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-right: 5px solid #b89b5e; }
+.booking-card h2 { color: #1a3a5f; margin-bottom: 10px; }
+.booking-card p { color: #666; margin-bottom: 20px; }
+
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; font-weight: bold; margin-bottom: 5px; color: #444; }
+.form-group select, .form-group input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+
+.btn-primary { background: #1a3a5f; color: #fff; border: none; padding: 12px 20px; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer; width: 100%; transition: 0.3s; }
+.btn-primary:hover { background: #122b47; }
+
+/* رسالة النجاح */
+.success-box { background: #e6f4ea; padding: 30px; border-radius: 8px; text-align: center; border: 2px solid #1e8e3e; }
+.success-box h2 { color: #1e8e3e; margin-bottom: 15px; }
+.success-box p { font-size: 16px; color: #333; }
+/* تنسيق أزرار النتيجة */
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background: #1a3a5f;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.btn-primary:hover { background: #122b47; }
+
+.btn-secondary {
+    background: #b89b5e;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.btn-secondary:hover { background: #9c804a; }

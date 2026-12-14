@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بدء الاختبار النظري - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <style>
+        /* تنسيقات الصفحة (CSS) */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+        body { background-color: #f4f6f9; color: #333; line-height: 1.6; }
+        .site-header { background-color: #ffffff; padding: 20px 0; border-bottom: 5px solid #1a3a5f; }
+        .header-top { display: flex; justify-content: space-between; align-items: center; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        .header-logo { width: 100px; border-radius: 50%; }
+        .header-center { text-align: center; }
+        .header-center h1 { color: #1a3a5f; font-size: 36px; margin-bottom: 5px; }
+        .main-nav { background-color: #122b47; padding: 10px 0; position: sticky; top: 0; z-index: 1000; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        .nav-links { list-style: none; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .nav-links li a { color: #ffffff; text-decoration: none; padding: 10px 15px; border-radius: 5px; }
+        .nav-links li a:hover { background-color: #2a4d75; }
+        
+        .exam-main { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        .exam-card { background-color: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #1a3a5f; }
+        .exam-header h3 { color: #1a3a5f; margin-bottom: 10px; }
+        .progress-container { width: 100%; background-color: #eee; height: 8px; border-radius: 4px; margin-bottom: 30px; }
+        .progress-bar { height: 100%; background-color: #b89b5e; border-radius: 4px; transition: width 0.3s ease; }
+        
+        #questionText { color: #333; font-size: 22px; margin-bottom: 20px; text-align: right; }
+        
+        .options-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+        .option-btn { background-color: #f8f9fa; border: 2px solid #ddd; padding: 15px 20px; border-radius: 8px; font-size: 16px; color: #444; text-align: right; cursor: pointer; transition: all 0.2s; }
+        .option-btn:hover { background-color: #eef2f5; border-color: #1a3a5f; }
+        .option-btn.selected { background-color: #e6f4ea; border-color: #1e8e3e; color: #1e8e3e; font-weight: bold; }
+        
+        .exam-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+        .btn-skip { background-color: transparent; color: #d9534f; border: 2px solid #d9534f; padding: 10px 20px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer; }
+        .btn-skip:hover { background-color: #d9534f; color: white; }
+        .btn-next { background-color: #1a3a5f; color: white; border: none; padding: 12px 30px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer; }
+        .btn-next:hover { background-color: #122b47; }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>الاختبار النظري</h1>
+                <p>قياس مدى استيعابك لقوانين المرور</p>
+            </div>
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="../main/index.html">الرئيسية</a></li>
+                <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+                <li><a href="../guide/index.html">دليل التسجيل</a></li>
+                <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+                <li><a href="../dashboard/index.html">لوحة التحكم</a></li>
+                <li><a href="../about/index.html">عن المركز</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="exam-main">
+        <div class="container">
+            <div class="exam-card" id="examBox">
+                <div class="exam-header">
+                    <h3 id="qCounter">السؤال 1 من 10</h3>
+                    <div class="progress-container"><div class="progress-bar" id="progressBar" style="width: 10%;"></div></div>
+                </div>
+                
+                <div id="imageContainer"></div>
+                <h2 id="questionText">جاري التحميل...</h2>
+                <div class="options-list" id="optionsContainer"></div>
+                
+                <div class="exam-actions">
+                    <button class="btn-skip" onclick="skipQuestion()">تخطي السؤال</button>
+                    <button class="btn-next" onclick="nextQuestion()">السؤال التالي</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- الجافاسكربت مدمج هنا لضمان العمل 100% -->
+    <script>
+        const allQuestions = [
+            // أسئلة إرشادية
+            { type: "image", img: "../images/Guidance_signs/w2.jpeg", q: "ما هو التصرف الصحيح عند رؤية هذه العلامة؟", opts: ["تخفيف السرعة والاستعداد للانعطاف إلى اليسار", "الانعطاف إلى اليمين فوراً", "الاستمرار بنفس السرعة"], correct: 0 },
+            { type: "image", img: "../images/Guidance_signs/s1.jpeg", q: "على ماذا تدل هذه العلامة الزرقاء في الطرق السريعة؟", opts: ["وجود محطة وقود قريبة", "وجود موقف للسيارات", "وجود مستشفى ميداني"], correct: 0 },
+            { type: "image", img: "../images/Guidance_signs/e3.jpeg", q: "ما هي الفائدة الأساسية لهذه العلامة الإرشادية؟", opts: ["إعلام السائق بوجود موقف للسيارات", "إعلام السائق بوجود محطة قطار", "إعلام السائق بوجود مطعم"], correct: 0 },
+            // أسئلة مانعة
+            { type: "image", img: "../images/Prohibitory_signs/wq.jpeg", q: "ما هو الإجراء القانوني عند رؤية هذه العلامة؟", opts: ["الامتناع عن الدخول نهائياً", "الدخول بحذر", "إطلاق المنبه"], correct: 0 },
+            { type: "image", img: "../images/Prohibitory_signs/24.jpeg", q: "أين توضع عادة هذه العلامة التي تمنع استخدام المنبه؟", opts: ["بالقرب من المستشفيات والمناطق السكنية", "في الطرق السريعة المفتوحة", "في محطات الوقود"], correct: 0 },
+            { type: "image", img: "../images/Prohibitory_signs/ew.jpeg", q: "ما هي المخالفة التي ترتكبها إذا تجاوزت سيارة أمامك عند رؤية هذه العلامة؟", opts: ["مخالفة التجاوز الممنوع", "مخالفة السرعة الزائدة", "مخالفة عدم ربط الحزام"], correct: 0 },
+            // أسئلة طرق
+            { type: "image", img: "../images/Road_signs/w21.jpeg", q: "ما هو الغرض من هذه الخطوط البيضاء العريضة؟", opts: ["مكان مخصص لعبور المشاة", "مكان مخصص لوقوف السيارات", "مكان مخصص لسيارات الإسعاف"], correct: 0 },
+            { type: "image", img: "../images/Road_signs/we.jpeg", q: "ما هي الوظيفة الأساسية لهذه الخطوط البيضاء الفاصلة؟", opts: ["فصل المسارات وتنظيم حركة المرور", "منع المشاة من العبور", "تحديد أماكن الوقوف"], correct: 0 },
+            // أسئلة تحذيرية
+            { type: "image", img: "../images/Warning_signs/w1.jpeg", q: "ما هو الخطر القادم الذي تحذرك منه هذه العلامة؟", opts: ["منحدر شديد أو نزول خطير", "صعود جبلي", "طريق ضيق"], correct: 0 },
+            { type: "image", img: "../images/Warning_signs/w2.jpeg", q: "ماذا يعني شكل الطريق الذي تحذرك منه هذه العلامة؟", opts: ["طريق به سلسلة من المنعطفات المتعرجة", "طريق مستقيم طويل", "طريق به مطبات"], correct: 0 },
+            { type: "image", img: "../images/Warning_signs/ds.jpeg", q: "ما الذي يسبب اهتزازاً للمركبة في المنطقة التي تلي هذه العلامة؟", opts: ["مطبات في الطريق", "طريق زلق", "منعطف حاد"], correct: 0 },
+            // أسئلة نصية
+            { type: "text", q: "ماذا يجب أن تفعل عند وصولك إلى تقاطع تتحول فيه الإشارة الضوئية من الأخضر إلى الأصفر؟", opts: ["التوقف إذا كان ذلك آمناً", "زيادة السرعة لتجاوز الإشارة", "إطلاق المنبه لتجاوز السيارات"], correct: 0 },
+            { type: "text", q: "هل يجوز استخدام الهاتف المحمول باليد أثناء القيادة؟", opts: ["لا، يمنع منعاً باتاً", "نعم، إذا كانت السرعة أقل من 40 كم/س", "نعم، في الطرق الفرعية فقط"], correct: 0 },
+            { type: "text", q: "ما هو الإجراء الصحيح عند رؤية سيارة إسعاف أو إطفاء قادمة بصفارة الإنذار؟", opts: ["إفساح الطريق فوراً والوقوف إن لزم الأمر", "زيادة السرعة للهروب منها", "عدم الاهتمام لأنها في المسار الآخر"], correct: 0 },
+            { type: "text", q: "ما هو التصرف الأفضل عند الشعور بالتعب الشديد أو النعاس أثناء القيادة؟", opts: ["التوقف في مكان آمن وأخذ قسط من الراحة", "فتح النوافذ وزيادة السرعة", "شرب القهوة ومتابعة القيادة"], correct: 0 }
+        ];
+
+        let examQuestions = [];
+        let currentIdx = 0;
+        let score = 0;
+        let selectedOpt = null;
+
+        function startExam() {
+            let shuffled = allQuestions.sort(() => 0.5 - Math.random());
+            examQuestions = shuffled.slice(0, 10);
+            loadQuestion();
+        }
+
+        function loadQuestion() {
+            let q = examQuestions[currentIdx];
+            document.getElementById("qCounter").innerText = `السؤال ${currentIdx + 1} من 10`;
+            document.getElementById("progressBar").style.width = ((currentIdx + 1) / 10) * 100 + "%";
+            
+            let imgContainer = document.getElementById("imageContainer");
+            if (q.type === "image") {
+                imgContainer.innerHTML = `<img src="${q.img}" class="q-img" alt="علامة">`;
+            } else {
+                imgContainer.innerHTML = ""; 
+            }
+            
+            document.getElementById("questionText").innerText = q.q;
+            
+            let container = document.getElementById("optionsContainer");
+            container.innerHTML = "";
+            selectedOpt = null;
+            
+            q.opts.forEach((opt, i) => {
+                let btn = document.createElement("button");
+                btn.className = "option-btn";
+                btn.innerText = opt;
+                btn.onclick = () => {
+                    document.querySelectorAll(".option-btn").forEach(b => b.classList.remove("selected"));
+                    btn.classList.add("selected");
+                    selectedOpt = i;
+                };
+                container.appendChild(btn);
+            });
+        }
+
+        function nextQuestion() {
+            if (selectedOpt === null) { alert("الرجاء اختيار إجابة قبل الانتقال."); return; }
+            if (selectedOpt === examQuestions[currentIdx].correct) { score++; }
+            currentIdx++;
+            if (currentIdx < 10) { loadQuestion(); } else { finishExam(); }
+        }
+
+        function skipQuestion() {
+            currentIdx++;
+            if (currentIdx < 10) { loadQuestion(); } else { finishExam(); }
+        }
+
+        function finishExam() {
+            localStorage.setItem("examScore", score);
+            window.location.href = "../q1/index.html";
+        }
+
+        // بدء الاختبار فوراً عند تحميل الصفحة
+        window.onload = startExam;
+    </script>
+</body>
+</html>

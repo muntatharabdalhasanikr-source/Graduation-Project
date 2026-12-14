@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم الطالب - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body id="top">
+
+    <!-- الترويسة العلوية بالصورتين -->
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>لوحة تحكم الطالب</h1>
+                <p>مرحباً بك في بوابتك التعليمية</p>
+            </div>
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+
+    <!-- شريط القوائم الموحد والثابت -->
+        <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="../main/index.html">الرئيسية</a></li>
+                <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+                <li><a href="../guide/index.html">دليل التسجيل</a></li>
+                <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+                <li><a href="../about/index.html">عن المركز</a></li>
+                <!-- هذا السطر تمت إضافته وإخفاؤه مبدئياً -->
+                             <!-- بعد إغلاق قسم options-grid السابق -->
+            </div> 
+
+            <!-- قسم التعرف على الأسئلة الجديد -->
+            <section class="questions-section-dashboard">
+                <div class="questions-card-dashboard">
+                    <h2>التعرف على الأسئلة</h2>
+                    <p>قم بمراجعة جميع أسئلة الاختبار النظري، مع الإجابات الصحيحة والتوضيحات والشروحات لكل علامة مرورية قبل الدخول للاختبار.</p>
+                    <a href="../a1/index.html" class="btn-questions">اضغط للانتقال إلى صفحة تعرف على الأسئلة</a>
+                </div>
+            </section>
+            </ul>
+        </div>
+    </nav>
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- رسالة الترحيب والفاتورة -->
+            <section class="welcome-card">
+                <h2 id="welcomeMessage">أهلاً بك...</h2>
+                <div class="invoice-info">
+                    <p><strong>البرنامج المسجل:</strong> <span id="programDisplay">...</span></p>
+                    <p><strong>إجمالي الرسوم المدفوعة:</strong> <span id="totalDisplay">...</span> دينار</p>
+                </div>
+            </section>
+
+            <!-- خيارات الطالب -->
+            <div class="options-grid">
+                
+                <!-- بطاقة الاختبار النظري -->
+                <div class="option-card">
+                    <h3>📝 الاختبار النظري</h3>
+                    <p>قم بتقديم الاختبار النظري لقياس مدى استيعابك لقوانين المرور وعلامات السلامة.</p>
+                 <a href="../m1/index.html" class="btn-primary">ابدأ الاختبار النظري</a>
+                </div>
+
+                <!-- بطاقة الحصص العملية -->
+                <div class="option-card">
+                    <h3>🚗 الاختبار العملي </h3>
+                    <p>احجز موعدك للتدريب العملي داخل المركز مع مدرب معتمد.</p>
+                    <button class="btn-secondary" onclick="togglePracticalForm()">حجز حصة عملية الآن</button>
+                </div>
+            </div>
+
+            <!-- نموذج حجز الحصة العملية (مخفي في البداية) -->
+                        <!-- نموذج حجز الحصة العملية -->
+            <section id="practicalFormSection" class="practical-section" style="display: none;">
+                <h2>تفاصيل حجز الحصة العملية</h2>
+                <form id="practicalForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookingDate">تاريخ الحصة (اليوم / الشهر / السنة):</label>
+                            <input type="date" id="bookingDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingTime">الوقت:</label>
+                            <select id="bookingTime" required>
+                                <option value="08:00">8:00 صباحاً</option>
+                                <option value="10:00">10:00 صباحاً</option>
+                                <option value="12:00">12:00 ظهراً</option>
+                                <option value="16:00">4:00 عصراً</option>
+                                <option value="18:00">6:00 مساءً</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="instructor">جنس المدرب المفضل:</label>
+                            <select id="instructor">
+                                <option value="male">مدرب (رجل)</option>
+                                <option value="female">مدربة (امرأة)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="carType">نوع المركبة (حسب تسجيلك):</label>
+                            <!-- سيتم تعبئتها أوتوماتيكياً وتعطيلها من الجافاسكربت -->
+                            <select id="carType" disabled>
+                                <option value="private">سيارة صالون</option>
+                                <option value="truck">شاحنة</option>
+                                <option value="bus">باص</option>
+                                <option value="pickup">سيارة حمل</option>
+                                <option value="motorcycle">دراجة نارية</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="location">مكان التجمع:</label>
+                            <select id="location">
+                                <option value="main">المركز الرئيسي - بغداد - كرادة داخل - قرب ساحة الأندلس</option>
+                                <option value="branch2">الفرع الثاني - كربلاء - حي الحسين - قرب مستشفى الحسين</option>
+                                <option value="branch3">الفرع الثالث - بغداد - المنصور - قرب مول المنصور</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">ملاحظات إضافية (اختياري):</label>
+                        <textarea id="notes" rows="3" placeholder="أي تفاصيل تود إخبار المدرب بها..."></textarea>
+                    </div>
+
+                    <button type="button" class="btn-primary" onclick="confirmBooking()">تأكيد حجز الحصة</button>
+                </form>
+                
+                <div id="bookingSuccess" class="success-message" style="display: none;">
+                    ✅ تم تأكيد حجز الحصة العملية بنجاح! يرجى الحضور قبل الموعد بـ 15 دقيقة.
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مركز تدريب القيادة</p>
+        <a href="#top" class="back-to-top">العودة إلى الأعلى</a>
+    </footer>
+
+    <script src="dashboard.js"></script>
+        <script>
+        // إظهار رابط "التعرف على الأسئلة" بعد التسجيل
+        if (localStorage.getItem("isRegistered") === "true") {
+            document.getElementById("questionsNavLink").style.display = "block";
+        }
+    </script>
+</body>
+</html>

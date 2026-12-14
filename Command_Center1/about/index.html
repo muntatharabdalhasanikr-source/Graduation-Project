@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن المركز - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>عن المركز</h1>
+                <p>تعرف على فريقنا ومواقعنا وبيانات التواصل</p>
+            </div>
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+<nav class="main-nav">
+    <div class="container">
+        <ul class="nav-links">
+            <li><a href="../main/index.html">الرئيسية</a></li>
+            <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+            <li><a href="../guide/index.html">دليل التسجيل</a></li>
+            <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+            <li><a href="../about/index.html">عن المركز</a></li>
+            <li id="questionsNavLink" style="display: none;"><a href="../questions/index.html">التعرف على الأسئلة</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- نبذة مفصلة -->
+            <section class="about-section">
+                <h2>نبذة عن مركز تدريب القيادة</h2>
+                <p>تأسس مركزنا ليكون صرحاً تعليمياً رائداً في مجال تدريب القيادة الآمنة. نحن لا نكتفي بتعليم المهارات الميكانيكية، بل نغرس ثقافة المسؤولية والالتزام بقوانين المرور. يضم المركز أسطولاً حديثاً من المركبات (صالون، حمل، شاحنات، باصات، ودراجات نارية) لتناسب جميع احتياجات المتدربين.</p>
+                <p>نفتخر بفريق من المدربين المعتمدين ذوي الخبرة الطويلة، والذين يستخدمون أحدث الأساليب التعليمية لضمان وصول المعلومة بسهولة وبساطة.</p>
+            </section>
+
+            <!-- المدربين -->
+            <section class="trainers-section">
+                <h2>فريق المدربين</h2>
+                <ul>
+                    <li><strong>منتظر أحمد:</strong> خبير في تدريب سيارات الصالون والقيادة الرباعية (خبرة 15 عاماً).</li>
+                
+                    <li><strong>محمد حميد</strong> مدرب معتمدة لقيادة السيارات الصالون والدراجات النارية (خبرة 8 أعوام).</li>
+                   <li><strong>محمد حيدر:</strong> متخصص في تدريب خبرة في سيارة الحمل الثقيلة  (خبرة 8 أعوام).</li>
+                   <li><strong>محمدعلي عبد محمود </strong> مدرب معتمدة لقيادة السيارات الصالون والدراجات النارية (خبرة 8 أعوام).</li>
+                    <li><strong>علي حسنين صباح </strong> مدرب معتمدة لقيادة السيارات الصالون  (خبرة 8 أعوام).</li>
+                    <li><strong> مؤمل سعد </strong> مدرب معتمدة لقيادة شاحانت   (خبرة 8 أعوام).</li>
+
+                </ul>
+            </section>
+
+            <!-- مواقع التدريب وأوقات العمل -->
+            <section class="locations-section">
+                <h2>مواقع التدريب وأوقات العمل</h2>
+                <ul>
+                    <li><strong>المركز الرئيسي (بغداد):</strong> كرادة داخل - قرب ساحة الأندلس. (8:00 صباحاً - 8:00 مساءً)</li>
+                    <li><strong>الفرع الثاني (كربلاء):</strong> حي الحسين - قرب مستشفى الحسين. (9:00 صباحاً - 6:00 مساءً)</li>
+                    <li><strong>الفرع الثالث (بغداد):</strong> المنصور - قرب مول المنصور. (8:00 صباحاً - 8:00 مساءً)</li>
+                </ul>
+            </section>
+
+            <!-- بيانات الاتصال ونموذج الاستفسار -->
+            <section class="contact-section">
+                <h2>بيانات الاتصال والاستفسار</h2>
+                <div class="contact-info">
+                    <p>📞 <strong>الهاتف:</strong> <a href="tel:+9647700000000">07700000000</a></p>
+                    <p>✉️ <strong>البريد:</strong> <a href="mailto:info@driving.com">info@driving.com</a></p>
+                </div>
+                
+                <h3>أرسل لنا استفسارك</h3>
+                <form id="inquiryForm" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="inqName">الاسم:</label>
+                        <input type="text" id="inqName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inqPhone">رقم الهاتف:</label>
+                        <input type="tel" id="inqPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inqMsg">الرسالة:</label>
+                        <textarea id="inqMsg" rows="4" required></textarea>
+                    </div>
+                    <button type="button" class="btn-send" onclick="sendInquiry()">إرسال الاستفسار</button>
+                </form>
+                <p id="inqResult" style="color: #1e8e3e; font-weight: bold; display: none;">✅ تم استلام استفسارك، سنتواصل معك قريباً.</p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مركز تدريب القيادة</p>
+        <a href="#top" class="back-to-top">العودة إلى الأعلى</a>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+</html>

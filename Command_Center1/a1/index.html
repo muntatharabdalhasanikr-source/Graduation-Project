@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التعرف على الأسئلة - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <link rel="stylesheet" href="a1.css">
+</head>
+<body>
+
+    <!-- الترويسة الموحدة -->
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>التعرف على الأسئلة</h1>
+                <p>مراجعة شاملة لعلامات المرور وقوانين السلامة</p>
+            </div>
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+
+    <!-- شريط التنقل (موحد بدون رابط الأسئلة) -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="../main/index.html">الرئيسية</a></li>
+                <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+                <li><a href="../guide/index.html">دليل التسجيل</a></li>
+                <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+                <li><a href="../dashboard/index.html">لوحة التحكم</a></li>
+                <li><a href="../about/index.html">عن المركز</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- حاوية الأسئلة التي سيملؤها الجافاسكربت -->
+            <div id="questionsContainer" class="questions-grid"></div>
+        </div>
+                    <!-- قسم الوسائط (فيديو يوتيوب فقط) -->
+            <section class="media-section">
+                <h2 class="media-title">مكتبة الوسائط</h2>
+                <h3 class="video-subtitle">فيديو تعريفي</h3>
+                
+              <iframe 
+              class="youtube-video"
+               src="https://www.youtube.com/embed/p_9FA5rFXzY" 
+               title="فيديو تعريفي بمركز تدريب القيادة" 
+               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+              allowfullscreen>
+             </iframe>
+            </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مركز تدريب القيادة</p>
+    </footer>
+
+    <script src="a1.js"></script>
+</body>
+</html>

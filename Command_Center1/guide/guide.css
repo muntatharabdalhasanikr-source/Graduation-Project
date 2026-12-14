@@ -1,0 +1,255 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================================
+   الترويسة مع الصور (موحدة)
+   ========================================= */
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 5px solid #1a3a5f;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-logo {
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    color: #1a3a5f;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.header-center p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* =========================================
+   شريط القوائم الموحد والثابت
+   ========================================= */
+.main-nav {
+    background-color: #122b47;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #2a4d75;
+}
+
+.nav-links li a.active {
+    background-color: #b89b5e;
+    font-weight: bold;
+}
+
+/* =========================================
+   الحاوية والأقسام
+   ========================================= */
+.main-content {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    border-right: 5px solid #1a3a5f;
+}
+
+section h2 {
+    color: #1a3a5f;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* =========================================
+   تنسيق الجدول
+   ========================================= */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.fees-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.fees-table caption {
+    font-weight: bold;
+    color: #b89b5e;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.fees-table th, .fees-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.fees-table th {
+    background-color: #1a3a5f;
+    color: white;
+}
+
+.fees-table tr:nth-child(even) {
+    background-color: #f9fbfc;
+}
+
+/* =========================================
+   تنسيق القوائم
+   ========================================= */
+.documents-list, .times-list, .steps-list {
+    padding-right: 20px;
+}
+
+.documents-list li, .times-list li, .steps-list li {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.steps-list li {
+    color: #1a3a5f;
+    font-weight: bold;
+}
+
+/* =========================================
+   قسم فحص العمر (Javascript)
+   ========================================= */
+.age-check-section {
+    background-color: #fdf3e1; /* لون خلفية مميز */
+    border-right-color: #b89b5e;
+}
+
+.age-check-section h2 {
+    color: #b89b5e;
+    border-bottom: none;
+}
+
+.form-group {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 10px;
+    border: 2px solid #1a3a5f;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 200px;
+}
+
+.check-btn {
+    background-color: #1a3a5f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.check-btn:hover {
+    background-color: #2a4d75;
+}
+
+.result-box {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* التذييل */
+.site-footer {
+    background-color: #122b47;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.back-to-top {
+    color: #b89b5e;
+    text-decoration: none;
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* التجاوب */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,214 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* الترويسة مع الصور */
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 5px solid #1a3a5f;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-logo {
+    width: 100px;
+    height: auto;
+    border-radius: 50%; /* جعل الشعارات دائرية قليلاً */
+}
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    color: #1a3a5f;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.header-center p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* شريط القوائم الموحد والثابت */
+.main-nav {
+    background-color: #122b47;
+    padding: 10px 0;
+    position: sticky; /* يثبت عند التمرير */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #2a4d75;
+}
+
+.nav-links li a.active {
+    background-color: #b89b5e; /* اللون الذهبي للنشط */
+    font-weight: bold;
+}
+
+/* الحاوية الرئيسية */
+.main-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+section h2 {
+    color: #1a3a5f;
+    margin-bottom: 20px;
+    border-right: 4px solid #b89b5e;
+    padding-right: 10px;
+}
+
+/* قسم تعريف المركز (float & clear) */
+.float-img {
+    float: left;
+    width: 300px;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.clear {
+    clear: both;
+}
+
+/* تنسيق القوائم */
+.steps-list {
+    padding-right: 20px;
+}
+
+.steps-list li {
+    margin-bottom: 10px;
+    color: #1a3a5f;
+    font-weight: bold;
+}
+
+.features-list {
+    list-style: none;
+    padding-right: 0;
+}
+
+.features-list li {
+    background-color: #f9fbfc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-right: 4px solid #1a3a5f;
+    border-radius: 4px;
+}
+
+/* قسم زر التسجيل */
+.register-section {
+    text-align: center;
+    background-color: #1a3a5f;
+    color: white;
+}
+
+.register-section h2 {
+    color: white;
+    border-right: none;
+}
+
+.register-btn {
+    display: inline-block;
+    background-color: #b89b5e;
+    color: white;
+    text-decoration: none;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #9c804a;
+}
+
+/* التذييل */
+.site-footer {
+    background-color: #122b47;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.site-footer a {
+    color: #b89b5e;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.back-to-top {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* التجاوب */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

@@ -1,0 +1,50 @@
+/* نفس التنسيقات الموحدة */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { background-color: #f4f6f9; color: #333; line-height: 1.6; }
+.site-header { background-color: #ffffff; padding: 20px 0; border-bottom: 5px solid #1a3a5f; }
+.header-top { display: flex; justify-content: space-between; align-items: center; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.header-logo { width: 100px; border-radius: 50%; }
+.header-center { text-align: center; }
+.header-center h1 { color: #1a3a5f; font-size: 36px; }
+.main-nav { background-color: #122b47; padding: 10px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.nav-links { list-style: none; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.nav-links li a { color: #ffffff; text-decoration: none; padding: 10px 15px; border-radius: 5px; transition: 0.3s; }
+.nav-links li a:hover { background-color: #2a4d75; }
+
+/* واجهة الاختبار */
+.exam-main { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+.exam-card { background-color: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #1a3a5f; }
+.exam-header h3 { color: #1a3a5f; margin-bottom: 10px; }
+.progress-container { width: 100%; background-color: #eee; height: 8px; border-radius: 4px; margin-bottom: 30px; }
+.progress-bar { height: 100%; background-color: #b89b5e; border-radius: 4px; transition: width 0.3s ease; }
+
+#questionText { color: #333; font-size: 22px; margin-bottom: 20px; text-align: right; }
+
+/* توسيط الصورة وإزالة القص */
+#imageContainer { 
+    text-align: center; 
+    width: 100%; 
+    margin-bottom: 20px; 
+}
+
+.q-img { 
+    display: block; 
+    margin: 0 auto 20px auto; 
+    width: 150px; 
+    height: auto; 
+    border-radius: 8px; 
+    border: 2px solid #eee; 
+    /* تم إزالة clip-path تماماً */
+}
+
+.options-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
+.option-btn { background-color: #f8f9fa; border: 2px solid #ddd; padding: 15px 20px; border-radius: 8px; font-size: 16px; color: #444; text-align: right; cursor: pointer; transition: all 0.2s; }
+.option-btn:hover { background-color: #eef2f5; border-color: #1a3a5f; }
+.option-btn.selected { background-color: #e6f4ea; border-color: #1e8e3e; color: #1e8e3e; font-weight: bold; }
+
+.exam-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+.btn-skip { background-color: transparent; color: #d9534f; border: 2px solid #d9534f; padding: 10px 20px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.btn-skip:hover { background-color: #d9534f; color: white; }
+.btn-next { background-color: #1a3a5f; color: white; border: none; padding: 12px 30px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.btn-next:hover { background-color: #122b47; }

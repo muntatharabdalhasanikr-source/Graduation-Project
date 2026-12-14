@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البرامج التدريبية - مركز تدريب القيادة</title>
+    <link rel="icon" type="image/jpeg" href="../images/x1.jpg">
+    <link rel="stylesheet" href="programs.css">
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-top">
+            <img src="../images/x1.jpg" alt="شعار يمين" class="header-logo">
+            <div class="header-center">
+                <h1>البرامج التدريبية</h1>
+                <p>اختر البرنامج والمركبة المناسبة لاحتياجاتك</p>
+            </div>
+            <!-- تم تعديل الصورة من y2 إلى y1 -->
+            <img src="../images/y1.jpg" alt="شعار يسار" class="header-logo">
+        </div>
+    </header>
+<nav class="main-nav">
+    <div class="container">
+        <ul class="nav-links">
+            <li><a href="../main/index.html">الرئيسية</a></li>
+            <li><a href="../programs/index.html">البرامج التدريبية</a></li>
+            <li><a href="../guide/index.html">دليل التسجيل</a></li>
+            <li><a href="../registration/index.html">التسجيل الإلكتروني</a></li>
+            <li><a href="../about/index.html">عن المركز</a></li>
+            <li id="questionsNavLink" style="display: none;"><a href="../questions/index.html">التعرف على الأسئلة</a></li>
+        </ul>
+    </div>
+</nav>
+    <main class="main-content">
+        <div class="container">
+            <section class="programs-section">
+                <h2>تفاصيل البرامج وأنواع المركبات</h2>
+                <div class="table-responsive">
+                    <table class="programs-table">
+                        <caption>جدول البرامج التدريبية وأنواع المركبات المتاحة</caption>
+                        <tr>
+                            <th>اسم البرنامج</th>
+                            <th>الوصف</th>
+                            <th>المستوى</th>
+                            <th>عدد الحصص</th>
+                            <th>نوع المركبة</th>
+                            <th>الإجراء</th>
+                        </tr>
+                        <tr>
+                            <td><strong>برنامج السيارات الصالون</strong></td>
+                            <td>تعلم أساسيات القيادة وقوانين المرور للسيارات الخاصة.</td>
+                            <td>مبتدئ</td>
+                            <td>15 حصة</td>
+                            <td>سيارة صالون (خصوصي)</td>
+                            <!-- زر اختيار البرنامج يمرر قيمة للجافاسكربت -->
+                            <td><button class="btn-select" onclick="selectProgram('private')">اختر</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>برنامج الشاحنات الثقيلة</strong></td>
+                            <td>تدريب مكثف على قيادة الشاحنات الكبيرة والمعدات الثقيلة.</td>
+                            <td>متقدم</td>
+                            <td>25 حصة</td>
+                            <td>شاحنة (حمل ثقيل)</td>
+                            <td><button class="btn-select" onclick="selectProgram('truck')">اختر</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>برنامج الحافلات (الباص)</strong></td>
+                            <td>تأهيل السائقين لقيادة الحافلات لنقل الركاب بأمان.</td>
+                            <td>متقدم</td>
+                            <td>20 حصة</td>
+                            <td>باص (حافلة)</td>
+                            <td><button class="btn-select" onclick="selectProgram('bus')">اختر</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>برنامج سيارات الحمل</strong></td>
+                            <td>تدريب على قيادة سيارات النقل الخفيف والمتوسط.</td>
+                            <td>متوسط</td>
+                            <td>15 حصة</td>
+                            <td>سيارة حمل (بيك أب)</td>
+                            <td><button class="btn-select" onclick="selectProgram('pickup')">اختر</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>برنامج الدراجات النارية</strong></td>
+                            <td>تدريب متخصص لقيادة الدراجات النارية مع إجراءات الأمان.</td>
+                            <td>مبتدئ إلى متوسط</td>
+                            <td>10 حصص</td>
+                            <td>دراجة نارية</td>
+                            <td><button class="btn-select" onclick="selectProgram('motorcycle')">اختر</button></td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+
+            <section class="benefits-section">
+                <h2>لماذا تختار برامجنا؟</h2>
+                <ul class="benefits-list">
+                    <li><strong>مدربون معتمدون:</strong> خبرة طويلة في مجال التدريب.</li>
+                    <li><strong>مركبات حديثة:</strong> مجهزة بأنظمة أمان متطورة.</li>
+                    <li><strong>مواعيد مرنة:</strong> تناسب جدولك اليومي.</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - مركز تدريب القيادة</p>
+        <a href="#top" class="back-to-top">العودة إلى الأعلى</a>
+    </footer>
+
+    <script src="programs.js"></script>
+</body>
+</html>
